@@ -1,3 +1,12 @@
+[✓] Flutter (Channel stable, 3.3.5, on macOS 13.0 22A380 darwin-arm, locale en-ID)
+[✓] Android toolchain - develop for Android devices (Android SDK version 33.0.0)
+[✓] Xcode - develop for iOS and macOS (Xcode 14.0.1)
+[✓] Chrome - develop for the web
+[✓] Android Studio (version 2021.1)
+[✓] VS Code (version 1.72.2)
+[✓] Connected device (2 available)
+[✓] HTTP Host Availability
+
 ```json
 {
     // Use IntelliSense to learn about possible attributes.
